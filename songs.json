@@ -161,6 +161,13 @@
     "description": ""
   },
   {
+    "id": "annihilation",
+    "title": "Annihilation! (feat. Rob Power)",
+    "audio": "assets/SkullPager-master.mp3",
+    "image": "assets/Annihilation.png",
+    "description": "AI doesn't show any mercy, so why should we?"
+  },
+  {
     "id": "dead-by-autumn",
     "title": "Dead by Autumn (feat. Annie Holland)",
     "audio": "assets/GentleRipper-master.mp3",
