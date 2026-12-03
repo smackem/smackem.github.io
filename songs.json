@@ -105,6 +105,13 @@
     "description": "Melodic Death Metal anthem featuring Insane Divinity's vocals."
   },
   {
+    "id": "river-of-red",
+    "title": "River of Red (feat. Annie Holland)",
+    "audio": "assets/DoomOwl-master.mp3",
+    "image": "assets/RiverOfRed.png",
+    "description": "Crushing Doom Metal featuring AI vocals"
+  },
+  {
     "id": "annihilation",
     "title": "Annihilation! (feat. Rob Power)",
     "audio": "assets/SkullPager-master.mp3",
