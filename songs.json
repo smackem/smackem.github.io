@@ -105,6 +105,13 @@
     "description": "Melodic Death Metal anthem featuring Insane Divinity's vocals."
   },
   {
+    "id": "fire-born",
+    "title": "Fire Born",
+    "audio": "assets/FireBorn-master.mp3",
+    "image": "assets/FireBorn.png",
+    "description": "Ambient doom metal instrumental"
+  },
+  {
     "id": "river-of-red",
     "title": "River of Red (feat. Annie Holland) (v2)",
     "audio": "assets/DoomOwl-master.mp3",
