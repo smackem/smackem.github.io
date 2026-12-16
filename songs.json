@@ -1,108 +1,10 @@
 [
   {
-    "id": "drag-ilho-cho",
-    "title": "Drag (feat. Ilho Cho) (v4)",
-    "audio": "assets/MorphineFlight-120bpm-master-001.mp3",
-    "image": "assets/Drag.jpeg",
-    "description": "Melodic heavy metal song featuring Ilho Cho's vocals."
-  },
-  {
-    "id": "chains-madditz",
-    "title": "Chains (feat. Madditz) (v3)",
-    "audio": "assets/FairGame-134bpm-master.mp3",
-    "image": "assets/Chains.jpeg",
-    "description": "Dark, gothic, heavy, melodic - featuring Madditz's vocals."
-  },
-  {
-    "id": "skinned-alive",
-    "title": "Skinned Alive (feat. Madditz) (v2)",
-    "audio": "assets/BlackPea_mk-148bpm-master.mp3",
-    "image": "assets/SkinnedAlive.jpg",
-    "description": "Up-tempo heavy metal song featuring Martin's vocals."
-  },
-  {
-    "id": "never-learn",
-    "title": "Never Learn (feat. Ilho Cho) (v2)",
-    "audio": "assets/NeverLearn-master.mp3",
-    "image": "assets/NeverLearn.jpg",
-    "description": "Upspeed heavy metal song featuring Ilho Cho's vocals."
-  },
-  {
-    "id": "selling-lies-feat-ilho-cho",
-    "title": "Selling Lies (feat. Ilho Cho)",
-    "audio": "assets/SellingLies-master.mp3",
-    "image": "assets/SellingLies.png",
-    "description": "Mid-paced Heavy Metal song featuring Ilho Cho's vocals."
-  },
-  {
-    "id": "deep-waves-feat-nyx-peccatum",
-    "title": "Deep Waves (feat. Nyx Peccatum) (v4)",
-    "audio": "assets/DeepWaves-121bpm-master.mp3",
-    "image": "assets/DeepWaves2.jpeg",
-    "description": "Melodic Metal featuring beautiful female vocals by Ukrainian singer Nyx Peccatum."
-  },
-  {
-    "id": "flight-call-feat-rhinefer",
-    "title": "Flight Call (feat. Rhinefer) (v3)",
-    "audio": "assets/FlightCall-108bpm-master.mp3",
-    "image": "assets/FlightCall.jpeg",
-    "description": "Mid-tempo doom metal ballad featuring female vocals by Rhinefer."
-  },
-  {
-    "id": "arch-nemesis-feat-insane-divinity",
-    "title": "Arch Nemesis (feat. Insane Divinity)",
-    "audio": "assets/ArchNemesis-160bpm-v11-master.mp3",
-    "image": "assets/ArchNemesis.jpeg",
-    "description": "Melodic Death Metal featuring Insane Divinity on vocals."
-  },
-  {
-    "id": "way-to-valhalla-feat-insane-divinity",
-    "title": "Way to Valhalla (feat. Insane Divinity)",
-    "audio": "assets/GreatValhalla-master-72bpm-master.mp3",
-    "image": "assets/WayToValhalla.png",
-    "description": "Epic Melodic Death Metal featuring Insane Divinity on vocals."
-  },
-  {
-    "id": "vampire-hunters-requiem-feat-insane-divinity",
-    "title": "Vampire Hunter's Requiem (feat. Insane Divinity) (v3)",
-    "audio": "assets/DeathRider-150bpm-master-v3.mp3",
-    "image": "assets/DeathRider.jpeg",
-    "description": "Melodic Death Metal featuring Insane Divinity on vocals"
-  },
-  {
-    "id": "wintry-silence-insane",
-    "title": "Wintry Silence (feat. Insane Divinity)",
-    "audio": "assets/WintrySilence-114bpm-master.mp3",
-    "image": "assets/WintrySilence.png",
-    "description": "Frosted Black Metal featuring Insane Divinity on vocals"
-  },
-  {
-    "id": "gore-fields-insane",
-    "title": "Gore Fields (feat. Insane Divinity)",
-    "audio": "assets/GoreFields-70bpm-master.mp3",
-    "image": "assets/GoreFields.png",
-    "description": "Melodeath ballad featuring Insane Divinity on vocals"
-  },
-  {
-    "id": "badass-badger-insane",
-    "title": "Badass Badger (feat. Insane Divinity) (v2)",
-    "audio": "assets/HoneyBadger-master.mp3",
-    "image": "assets/HoneyBadger.png",
-    "description": "Brutal, fast, fearless, black & white!"
-  },
-  {
-    "id": "victories-feat-insane-divinity",
-    "title": "Victories (feat. Insane Divinity) (v4)",
-    "audio": "assets/Victories-insane.mp3",
-    "image": "assets/Victories.png",
-    "description": "Epic Melodic Death Metal featuring Insane Divinity's vocals."
-  },
-  {
-    "id": "overdozem-insane",
-    "title": "Overdozem (feat. Insane Divinity) (v8)",
-    "audio": "assets/Overdozem_1-172bpm-master-v8.mp3",
-    "image": "assets/Overdozem-insane2.jpeg",
-    "description": "Melodic Death Metal anthem featuring Insane Divinity's vocals."
+    "id": "steel-fortress",
+    "title": "Steel Fortress (feat. Angela White-Hart)",
+    "audio": "assets/RamHead-master.mp3",
+    "image": "assets/SteelFortress.png",
+    "description": "Blackened Heavy Metal with harsh female vocals (vocals courtesy of AI)"
   },
   {
     "id": "fire-born",
@@ -264,5 +166,54 @@
     "audio": "assets/Serenadem-master.mp3",
     "image": "assets/Serenadem.png",
     "description": "Solemn instrumental ballad, suitable for a slow dance after a fine diner.~\nLet’s serenad’em…"
+  },
+  {
+    "id": "drag-ilho-cho",
+    "title": "Drag (feat. Ilho Cho) (v4)",
+    "audio": "assets/MorphineFlight-120bpm-master-001.mp3",
+    "image": "assets/Drag.jpeg",
+    "description": "Melodic heavy metal song featuring Ilho Cho's vocals."
+  },
+  {
+    "id": "chains-madditz",
+    "title": "Chains (feat. Madditz) (v3)",
+    "audio": "assets/FairGame-134bpm-master.mp3",
+    "image": "assets/Chains.jpeg",
+    "description": "Dark, gothic, heavy, melodic - featuring Madditz's vocals."
+  },
+  {
+    "id": "skinned-alive",
+    "title": "Skinned Alive (feat. Madditz) (v2)",
+    "audio": "assets/BlackPea_mk-148bpm-master.mp3",
+    "image": "assets/SkinnedAlive.jpg",
+    "description": "Up-tempo heavy metal song featuring Martin's vocals."
+  },
+  {
+    "id": "never-learn",
+    "title": "Never Learn (feat. Ilho Cho) (v2)",
+    "audio": "assets/NeverLearn-master.mp3",
+    "image": "assets/NeverLearn.jpg",
+    "description": "Upspeed heavy metal song featuring Ilho Cho's vocals."
+  },
+  {
+    "id": "selling-lies-feat-ilho-cho",
+    "title": "Selling Lies (feat. Ilho Cho)",
+    "audio": "assets/SellingLies-master.mp3",
+    "image": "assets/SellingLies.png",
+    "description": "Mid-paced Heavy Metal song featuring Ilho Cho's vocals."
+  },
+  {
+    "id": "deep-waves-feat-nyx-peccatum",
+    "title": "Deep Waves (feat. Nyx Peccatum) (v4)",
+    "audio": "assets/DeepWaves-121bpm-master.mp3",
+    "image": "assets/DeepWaves2.jpeg",
+    "description": "Melodic Metal featuring beautiful female vocals by Ukrainian singer Nyx Peccatum."
+  },
+  {
+    "id": "flight-call-feat-rhinefer",
+    "title": "Flight Call (feat. Rhinefer) (v3)",
+    "audio": "assets/FlightCall-108bpm-master.mp3",
+    "image": "assets/FlightCall.jpeg",
+    "description": "Mid-tempo doom metal ballad featuring female vocals by Rhinefer."
   }
 ]
