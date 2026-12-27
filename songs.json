@@ -1,5 +1,12 @@
 [
   {
+    "id": "isle-of-gallows",
+    "title": "Isle of Gallows (feat. Angela White-Hart)",
+    "audio": "assets/IsleOfGallows-master.mp3",
+    "image": "assets/IsleOfGallows.png",
+    "description": "Death Doom with harsh female vocals (vocals courtesy of AI)"
+  },
+  {
     "id": "steel-fortress",
     "title": "Steel Fortress (feat. Angela White-Hart) (v3)",
     "audio": "assets/RamHead-master.mp3",
